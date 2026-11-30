@@ -30,7 +30,7 @@
     'Dr Recorder': ['Python', 'Flask', 'JavaScript', 'SQLite', 'Pydub'],
     'Health Discernment': ['Python', 'TensorFlow', 'scikit-learn', 'Flask'],
     'Galaxy collision GNN': ['Python', 'GNNs', 'Streamlit'],
-    'living-docs': ['Claude Code', 'Agents', 'JavaScript'],
+    'sync-docs': ['Claude Code', 'Agents', 'JavaScript'],
     'deep-tester': ['Claude Code', 'Agents'],
     'test-case-generator': ['Claude Code', 'Agents'],
     'daily-ai-digest': ['Python', 'Prefect', 'DeepSeek'],
