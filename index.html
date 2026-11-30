@@ -1,599 +1,357 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohammed Sarim | AI Developer</title>
-  <link rel="icon" type="image/x-icon" href="media/favicon.ico">
-  <!-- Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700;900&display=swap"
-    rel="stylesheet">
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <!-- CSS -->
-  <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-  <!-- Three.js -->
-   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <title>Mohammed Sarim, data scientist &amp; AI researcher</title>
+  <meta name="description" content="Mohammed Sarim, data scientist at QuantFlow AG and AI researcher from Aligarh Muslim University. Papers on LLM evaluation, prompt engineering and speech-to-speech translation, and the AI tools built alongside them: Marrow, Storyboard AI, excalidraw-ai.">
+  <link rel="canonical" href="https://exc33ded.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammed Sarim, data scientist & AI researcher">
+  <meta property="og:description" content="Papers and systems, plotted in one space.">
+  <meta property="og:url" content="https://exc33ded.github.io/portfolio/">
+  <meta property="og:image" content="https://exc33ded.github.io/portfolio/media/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0e13" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="media/favicon.ico" sizes="any">
+  <link rel="manifest" href="site.webmanifest">
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&family=Fragment+Mono&family=STIX+Two+Text:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://exc33ded.github.io/portfolio/#me", "name": "Mohammed Sarim", "jobTitle": "Data Scientist", "description": "Data scientist and AI researcher working on LLM evaluation, speech translation and applied machine learning.", "image": "https://exc33ded.github.io/portfolio/media/about-pic.webp", "worksFor": {"@type": "Organization", "name": "QuantFlow AG"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Aligarh Muslim University"}, "homeLocation": {"@type": "Place", "name": "Aligarh, Uttar Pradesh, India"}, "knowsAbout": ["Large language models", "LLM evaluation", "Prompt engineering", "AI agents", "Gemini", "DeepSeek", "Ollama", "OpenAI-compatible APIs", "Hugging Face Transformers", "Claude Code", "Speech-to-speech translation", "Speech recognition (Whisper)", "Text-to-speech (Kokoro)", "Image generation (FLUX)", "OpenCV", "OCR", "Pydub", "Machine learning", "scikit-learn", "TensorFlow", "Keras", "Graph neural networks", "NumPy", "Pandas", "Matplotlib", "NLTK", "Python", "Flask", "FastAPI", "Django", "Pydantic", "JavaScript", "React", "Streamlit", "Kotlin", "Jetpack Compose", "PHP", "SQLite", "MySQL", "Docker", "Prefect", "Git", "Data science"], "url": "https://exc33ded.github.io/portfolio/", "sameAs": ["https://github.com/exc33ded", "https://www.linkedin.com/in/mohammed-sarim-ml/", "https://sarimblog.vercel.app/"]}, {"@type": "WebSite", "name": "Mohammed Sarim", "url": "https://exc33ded.github.io/portfolio/", "author": {"@id": "https://exc33ded.github.io/portfolio/#me"}}, {"@type": "ScholarlyArticle", "headline": "Generating Reliable Software Project Task Flows with Large Language Models: The Role of Prompt Engineering and Robust Evaluation", "author": {"@id": "https://exc33ded.github.io/portfolio/#me"}, "datePublished": "2025", "isPartOf": {"@type": "Periodical", "name": "Scientific Reports"}, "url": "https://www.nature.com/articles/s41598-025-19170-9", "about": ["Large language models", "LLM evaluation", "Prompt engineering", "Hybrid Semantic Similarity Metric"]}, {"@type": "ScholarlyArticle", "headline": "Cryptocurrency and Blockchain Innovations: Mapping the Frontiers of Digital Trust", "author": {"@id": "https://exc33ded.github.io/portfolio/#me"}, "datePublished": "2025", "isPartOf": {"@type": "PublicationEvent", "name": "IEEE ICCCNT 2025"}, "about": ["Blockchain", "Cryptocurrency", "DeFi"]}, {"@type": "ScholarlyArticle", "headline": "Direct Speech to Speech Translation: A Review", "author": {"@id": "https://exc33ded.github.io/portfolio/#me"}, "datePublished": "2025", "url": "https://arxiv.org/abs/2503.04799", "about": ["Speech-to-speech translation"]}, {"@type": "ScholarlyArticle", "headline": "Machine Learning Based Predictive Modeling of Student Counseling Gratification", "author": {"@id": "https://exc33ded.github.io/portfolio/#me"}, "datePublished": "2023", "isPartOf": {"@type": "Periodical", "name": "International Journal of Information Technology"}, "url": "https://link.springer.com/article/10.1007/s41870-023-01620-0", "sameAs": "https://doi.org/10.1007/s41870-023-01620-0", "about": ["Machine learning", "Education"]}]}
+  </script>
 </head>
-
 <body>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="container">
-      <a href="#" class="logo">MS</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#volunteer">Volunteer</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="https://sarimblog.vercel.app/" target="_blank">Blog</a>
-        <a href="#contact" class="btn-primary">Contact</a>
-      </div>
-      <div class="theme-toggle">
-        <span class="material-icons">dark_mode</span>
-      </div>
-      <div class="hamburger">
-        <span></span><span></span><span></span>
-      </div>
-    </div>
-  </nav>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-out" viewBox="0 0 16 16"><path d="M5 3h8v8M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 2v12M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 16 16"><path d="M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3" stroke="currentColor" stroke-width="1.4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Hero Section -->
-  <section class="hero" id="about">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text" data-aos="fade-right">
-          <h1>Mohammed <span class="highlight">Sarim</span></h1>
-          <h2>AI Developer & Researcher</h2>
-          <p>Building intelligent solutions through data science and machine learning</p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn-primary">View Projects</a>
-            <a href="https://drive.google.com/file/d/1Rd-3-D1__ZuHwgH508k9VoCGZrj4o_93/view?usp=sharing" class="btn-secondary">Download CV</a>
-          </div>
-        </div>
-        <div class="hero-image" data-aos="fade-left">
-          <div class="image-container">
-            <img src="media/about-pic.png" alt="Mohammed Sarim">
-          </div>
-        </div>
-      </div>
-      <div class="scroll-indicator">
-        <div class="mouse">
-          <div class="wheel"></div>
-        </div>
-        <p>Scroll to explore</p>
-      </div>
-    </div>
-  </section>
+  <header class="top">
+    <a class="mark" href="#top">M. Sarim</a>
+    <nav aria-label="Primary">
+      <a class="blog" href="#about">About</a>
+      <a href="#papers">Papers</a>
+      <a href="#systems">Work</a>
+      <a href="#path">Path</a>
+      <a href="#contact">Contact</a>
+      <a class="blog" href="https://sarimblog.vercel.app/" target="_blank" rel="noopener">Blog<svg class="i"><use href="#i-out"/></svg></a>
+      <a class="cv" href="https://drive.google.com/file/d/1Rd-3-D1__ZuHwgH508k9VoCGZrj4o_93/view?usp=sharing" target="_blank" rel="noopener">CV<svg class="i"><use href="#i-out"/></svg></a>
+      <button class="theme" type="button" aria-label="Switch to dark theme"><svg class="i-moon"><use href="#i-moon"/></svg><svg class="i-sun"><use href="#i-sun"/></svg></button>
+    </nav>
+  </header>
 
-  <!-- About Section -->
-  <section class="about-section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-card" data-aos="fade-up">
-          <div class="icon"><span class="material-icons">psychology</span></div>
-          <h3>Problem Solver</h3>
-          <p>Dedicated to finding elegant solutions to complex problems through data-driven approaches.</p>
-        </div>
-        <div class="about-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="icon"><span class="material-icons">analytics</span></div>
-          <h3>Data Scientist</h3>
-          <p>Extracting meaningful insights from data to drive business decisions and innovation.</p>
-        </div>
-        <div class="about-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="icon"><span class="material-icons">smart_toy</span></div>
-          <h3>AI Developer</h3>
-          <p>Building and deploying machine learning models to solve real-world challenges.</p>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <div class="hero-head">
+        <figure class="hero-photo">
+          <img src="media/about-pic.webp" width="322" height="322" alt="Mohammed Sarim at a lectern, working on a laptop during a talk" fetchpriority="high">
+          <figcaption><b>Fig. 0.</b> The author, presenting at AMU.</figcaption>
+        </figure>
+        <h1 id="name">Mohammed Sarim</h1>
+        <p class="lede">Data scientist at QuantFlow AG, and AI researcher. I study whether language models can be trusted with real work, and build the tools that put them to it.</p>
+      </div>
+
+      <figure class="fig1">
+        <div class="brain" id="brain" role="img" aria-label="An animated brain made of points. Skills sit in five lobes and are wired where they were used together; the same skills are listed as buttons below."></div>
+        <figcaption class="caption" id="caption" aria-live="polite">
+          <p><b>Fig. 1.</b> My toolbox as a brain: 38 skills in five lobes, wired where I used them together in a project. Every dot is a neuron that belongs to a skill. Hover or tap any of them, or drag to turn the brain.</p>
+        </figcaption>
+      </figure>
+      <div class="legend">
+        <p>Major skills</p>
+        <div class="majors"><button type="button" data-skill="Python" style="--c: var(--c-apps)">Python</button><button type="button" data-skill="Agents" style="--c: var(--c-llm)">Agents</button><button type="button" data-skill="LLM evaluation" style="--c: var(--c-llm)">LLM evaluation</button><button type="button" data-skill="Gemini" style="--c: var(--c-llm)">Gemini</button><button type="button" data-skill="Whisper" style="--c: var(--c-sense)">Whisper</button><button type="button" data-skill="FLUX" style="--c: var(--c-sense)">FLUX</button><button type="button" data-skill="scikit-learn" style="--c: var(--c-ml)">scikit-learn</button><button type="button" data-skill="TensorFlow" style="--c: var(--c-ml)">TensorFlow</button><button type="button" data-skill="Flask" style="--c: var(--c-apps)">Flask</button><button type="button" data-skill="Docker" style="--c: var(--c-data)">Docker</button></div>
+        <button type="button" class="all-toggle" aria-expanded="false" aria-controls="all-skills">Show all 38 skills</button>
+        <div class="all-skills" id="all-skills" hidden>
+          <div class="lobe-row" style="--c: var(--c-llm)"><p>Frontal lobe <span>Language models &amp; agents</span></p><div><button type="button" data-skill="Gemini">Gemini</button><button type="button" data-skill="DeepSeek">DeepSeek</button><button type="button" data-skill="Ollama">Ollama</button><button type="button" data-skill="OpenAI-compatible APIs">OpenAI-compatible APIs</button><button type="button" data-skill="Transformers">Transformers</button><button type="button" data-skill="Agents">Agents</button><button type="button" data-skill="Claude Code">Claude Code</button><button type="button" data-skill="LLM evaluation">LLM evaluation</button><button type="button" data-skill="Prompt engineering">Prompt engineering</button></div></div>
+          <div class="lobe-row" style="--c: var(--c-sense)"><p>Temporal lobe <span>Speech &amp; vision</span></p><div><button type="button" data-skill="Whisper">Whisper</button><button type="button" data-skill="Kokoro TTS">Kokoro TTS</button><button type="button" data-skill="FLUX">FLUX</button><button type="button" data-skill="OpenCV">OpenCV</button><button type="button" data-skill="OCR">OCR</button><button type="button" data-skill="Pydub">Pydub</button></div></div>
+          <div class="lobe-row" style="--c: var(--c-ml)"><p>Parietal lobe <span>Machine learning</span></p><div><button type="button" data-skill="scikit-learn">scikit-learn</button><button type="button" data-skill="TensorFlow">TensorFlow</button><button type="button" data-skill="Keras">Keras</button><button type="button" data-skill="GNNs">GNNs</button><button type="button" data-skill="NumPy">NumPy</button><button type="button" data-skill="Pandas">Pandas</button><button type="button" data-skill="Matplotlib">Matplotlib</button><button type="button" data-skill="NLTK">NLTK</button></div></div>
+          <div class="lobe-row" style="--c: var(--c-apps)"><p>Occipital lobe <span>Apps &amp; backend</span></p><div><button type="button" data-skill="Python">Python</button><button type="button" data-skill="Flask">Flask</button><button type="button" data-skill="FastAPI">FastAPI</button><button type="button" data-skill="Django">Django</button><button type="button" data-skill="Pydantic">Pydantic</button><button type="button" data-skill="JavaScript">JavaScript</button><button type="button" data-skill="React">React</button><button type="button" data-skill="Streamlit">Streamlit</button><button type="button" data-skill="Kotlin">Kotlin</button><button type="button" data-skill="PHP">PHP</button></div></div>
+          <div class="lobe-row" style="--c: var(--c-data)"><p>Cerebellum <span>Data &amp; infrastructure</span></p><div><button type="button" data-skill="SQLite">SQLite</button><button type="button" data-skill="MySQL">MySQL</button><button type="button" data-skill="Docker">Docker</button><button type="button" data-skill="Prefect">Prefect</button><button type="button" data-skill="Git">Git</button></div></div>
         </div>
       </div>
-      <div class="connect-links" data-aos="fade-up">
-        <a href="mailto:msarim9662@gmail.com" class="connect-item">
-          <span class="material-icons">email</span>
-          <span>msarim9662@gmail.com</span>
-        </a>
-        <a href="tel:+917417800414" class="connect-item">
-          <span class="material-icons">phone</span>
-          <span>+91 7417800414</span>
-        </a>
-        <a href="https://www.linkedin.com/in/mohammed-sarim-ml/" target="_blank" class="connect-item">
-          <span class="material-icons" style="width: 30px;">linkedin</span>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://github.com/exc33ded" target="_blank" class="connect-item">
-          <span class="material-icons">code</span>
-          <span>GitHub</span>
-        </a>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">Hi, I'm Sarim.</h2>
+      <div class="prose">
+        <p>I'm a data scientist at QuantFlow AG and an AI researcher from Aligarh, India. I studied at Aligarh Muslim University, where I also led the machine-learning track of the Google Developer Student Club and mentored students in AI.</p>
+        <p>Most of what I do circles one question: can a language model be handed a real task? Can it write a project plan you could actually follow? My <i>Scientific Reports</i> paper looks at how prompting and evaluation decide that. Can it help you understand a paper instead of summarising it away? That is Marrow. Can it turn a topic into a narrated film? That is Storyboard AI.</p>
+        <p>I also build tools for the way I work: Claude Code plugins that keep docs in sync and test running apps, and an Excalidraw agent that draws with you.</p>
+        <dl class="now">
+          <div><dt>Now</dt><dd>Data scientist at QuantFlow AG, since October 2025.</dd></div>
+          <div><dt>Building</dt><dd>Marrow, a research desk for one.</dd></div>
+          <div><dt>Writing</dt><dd><a href="https://sarimblog.vercel.app/" target="_blank" rel="noopener">sarimblog.vercel.app<svg class="i"><use href="#i-out"/></svg></a></dd></div>
+        </dl>
+        <p class="counts" aria-label="At a glance">
+          <span><b>4</b> papers</span><span><b>17</b> projects here</span><span><b>6</b> roles</span><span><b>2022–now</b> active</span>
+        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills Globe Section -->
-  <section class="skills-globe-section" id="skills">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Skills</h2>
-      <div class="globe-container" data-aos="fade-up">
-        <div id="globe"></div>
-        <div class="globe-controls">
-          <button class="globe-control-btn" id="autoRotate">
-            <span class="material-icons">rotate_right</span>
-          </button>
-          <button class="globe-control-btn" id="resetView">
-            <span class="material-icons">restart_alt</span>
-          </button>
-        </div>
+    <section class="papers wrap" id="papers" aria-labelledby="papers-h">
+      <div class="sec-head">
+        <h2 id="papers-h">Papers</h2>
+        <p>Four publications, newest first.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section class="experience-section" id="experience">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">March 2023 - May 2023</div>
-            <h3>Competitive Programming Intern</h3>
-            <h4>Computer Science Society, AMU</h4>
-            <ul>
-              <li>Solved 400+ competitive programming challenges</li>
-              <li>Collaborated on weekly coding contests</li>
-              <li>Enhanced problem-solving and algorithmic skills</li>
-            </ul>
-            <div class="skills-used">
-              <span>Data Structures</span>
-              <span>Algorithms</span>
-              <span>Problem Solving</span>
-            </div>
+      <ol class="refs">
+        <li id="w-hssm">
+          <span class="ref-n" aria-hidden="true">[1]</span>
+          <div>
+            <h3>Generating Reliable Software Project Task Flows with Large Language Models: The Role of Prompt Engineering and Robust Evaluation</h3>
+            <p class="meta">M. Sarim, et al. · <span>Scientific Reports, 2025</span></p>
+            <p>Benchmarks leading large language models on real-world software tutorials and introduces the Hybrid Semantic Similarity Metric (HSSM) to evaluate how reliable AI-generated task flows are.</p>
+            <p class="acts"><a href="https://www.nature.com/articles/s41598-025-19170-9" target="_blank" rel="noopener">Read in Scientific Reports<svg class="i"><use href="#i-out"/></svg></a></p>
           </div>
-        </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">March 2022 - May 2022</div>
-            <h3>Data Science Intern</h3>
-            <h4>SmartKnower</h4>
-            <ul>
-              <li>Developed predictive models for marketing optimization</li>
-              <li>Conducted comprehensive data analysis</li>
-              <li>Presented data-driven solutions to stakeholders</li>
-            </ul>
-            <div class="skills-used">
-              <span>Python</span>
-              <span>Machine Learning</span>
-              <span>Data Analysis</span>
-            </div>
+        </li>
+        <li id="w-chain">
+          <span class="ref-n" aria-hidden="true">[2]</span>
+          <div>
+            <h3>Cryptocurrency and Blockchain Innovations: Mapping the Frontiers of Digital Trust</h3>
+            <p class="meta">M. Sarim · <span>IEEE ICCCNT, 2025</span></p>
+            <p>A review of 2025's major advances in cryptocurrency and blockchain (DeFi growth, layer-2 and zero-knowledge scaling, security and privacy, regulation) to identify patterns and guide future research.</p>
+            <p class="acts"><span class="pending">In press. Link to follow.</span></p>
           </div>
-        </div>
+        </li>
+        <li id="w-s2st">
+          <span class="ref-n" aria-hidden="true">[3]</span>
+          <div>
+            <h3>Direct Speech to Speech Translation: A Review</h3>
+            <p class="meta">M. Sarim · <span>arXiv:2503.04799, 2025</span></p>
+            <p>A comprehensive analysis of current approaches and open challenges in direct speech-to-speech translation systems.</p>
+            <p class="acts"><a href="https://arxiv.org/abs/2503.04799" target="_blank" rel="noopener">Read on arXiv<svg class="i"><use href="#i-out"/></svg></a></p>
+          </div>
+        </li>
+        <li id="w-counsel">
+          <span class="ref-n" aria-hidden="true">[4]</span>
+          <div>
+            <h3>Machine Learning Based Predictive Modeling of Student Counseling Gratification</h3>
+            <p class="meta">M. Sarim, et al. · <span>Int. J. Inf. Technol. (Springer), 2023</span></p>
+            <p>A case study at Aligarh Muslim University on predicting, and improving, student counselling outcomes with machine learning.</p>
+            <p class="acts"><a href="https://link.springer.com/article/10.1007/s41870-023-01620-0" target="_blank" rel="noopener">Read on Springer<svg class="i"><use href="#i-out"/></svg></a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="systems wrap" id="systems" aria-labelledby="systems-h">
+      <div class="sec-head">
+        <h2 id="systems-h">Work</h2>
+        <p>Selected systems first, then everything else. All code is on GitHub.</p>
       </div>
-    </div>
-  </section>
 
-
-  <!-- Add this after the Experience section and before Publications section -->
-  <section class="volunteer-section" id="volunteer">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Volunteer Work</h2>
-      <div class="timeline">
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">September 2024 - June 2025</div>
-            <h3>AI Mentor</h3>
-            <h4>Computer Science Society - Aligarh Muslim University</h4>
-            <ul>
-              <li>Led initiatives to educate and inspire junior students about the transformative applications of AI in
-                diverse fields such as healthcare, finance, and technology.</li>
-              <li>Organized and supervised an AI-focused hackathon, fostering teamwork, innovation, and problem-solving
-                by addressing real-world challenges with AI-driven solutions.</li>
-              <li>Provided mentorship and guidance to students, encouraging active participation and exploration of
-                cutting-edge AI technologies.</li>
-            </ul>
-            <div class="skills-used">
-              <span>AI Education</span>
-              <span>Mentorship</span>
-              <span>Event Organization</span>
-            </div>
+      <article class="sys" id="w-marrow">
+        <figure class="shots" data-shots>
+          <div class="frame">
+            <img src="media/marrow/brief.webp" width="1280" height="800" alt="Marrow: a source open with its text on the left and its brief (problem, core idea, method, results) on the right" loading="lazy" decoding="async">
+            <img src="media/marrow/map.webp" width="1280" height="800" alt="Marrow: a concept map of sources and the ideas they share" loading="lazy" decoding="async" hidden>
           </div>
-        </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">August 2023 - August 2024</div>
-            <h3>Machine Learning Lead</h3>
-            <h4>GDSC - Aligarh Muslim University</h4>
-            <ul>
-              <li>Spearheaded the Machine Learning division, organizing and leading impactful events to promote machine
-                learning awareness and skills development within the student community.</li>
-              <li>Orchestrated a successful hackathon, providing a platform for students to showcase their innovation
-                and problem-solving abilities in the field of machine learning.</li>
-            </ul>
-            <div class="skills-used">
-              <span>ML Leadership</span>
-              <span>Event Management</span>
-              <span>Community Building</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">February 2023</div>
-            <h3>Report Writer</h3>
-            <h4>International Conference on Emerging Computational Intelligence</h4>
-            <ul>
-              <li>Compiled and summarized reports from various conference sessions, ensuring accuracy and clarity.</li>
-              <li>Assisted in the publication of summaries in a newspaper, demonstrating the ability to convey complex
-                information in an accessible manner.</li>
-            </ul>
-            <div class="skills-used">
-              <span>Technical Writing</span>
-              <span>Research</span>
-              <span>Communication</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Publications Section -->
-  <section class="publications-section" id="publications">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Publications</h2>
-      <div class="publications-grid">
-
-        <div class="publication-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="publication-content">
-            <div class="pub-header">
-              <h3>Generating Reliable Software Project Task Flows with Large Language Models: The Role of Prompt Engineering and Robust Evaluation</h3>
-              <div class="pub-authors">M. Sarim, et al.</div>
-            </div>
-            <p class="pub-abstract">A framework that benchmarks leading large language models on real-world software tutorials and introduces the Hybrid Semantic Similarity Metric (HSSM) to robustly evaluate the procedural reliability of AI-generated task flows.</p>
-            <div class="publication-meta">
-              <div class="pub-venue">Scientific Reports — 2025</div>
-              <div class="pub-actions">
-                <a href="#" class="btn-text pub-read" data-title="Generating Reliable Software Project Task Flows with Large Language Models: The Role of Prompt Engineering and Robust Evaluation" data-authors="M. Sarim, et al." data-venue="Scientific Reports — 2025" data-abstract="A framework that benchmarks leading large language models on real-world software tutorials and introduces the Hybrid Semantic Similarity Metric (HSSM) to robustly evaluate the procedural reliability of AI-generated task flows." data-link="#">Read (Coming Soon) <span class="material-icons">arrow_forward</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="publication-card" data-aos="fade-up" data-aos-delay="120">
-          <div class="publication-content">
-            <div class="pub-header">
-              <h3>Cryptocurrency and Blockchain Innovations: Mapping the Frontiers of Digital Trust</h3>
-              <div class="pub-authors">M. Sarim</div>
-            </div>
-            <p class="pub-abstract">A review of 2025’s major advances in cryptocurrency and blockchain—spanning DeFi growth, Layer-2 and zero-knowledge scaling, security/privacy challenges, and regulatory trends—to identify patterns and guide future research.</p>
-            <div class="publication-meta">
-              <div class="pub-venue">IEEE ICCCNT — 2025</div>
-              <div class="pub-actions">
-                <a href="#" class="btn-text pub-read" data-title="Cryptocurrency and Blockchain Innovations: Mapping the Frontiers of Digital Trust" data-authors="M. Sarim" data-venue="IEEE ICCCNT — 2025" data-abstract="A review of 2025’s major advances in cryptocurrency and blockchain—spanning DeFi growth, Layer-2 and zero-knowledge scaling, security/privacy challenges, and regulatory trends—to identify patterns and guide future research." data-link="#">Read (Coming Soon) <span class="material-icons">arrow_forward</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="publication-card" data-aos="fade-up" data-aos-delay="140">
-          <div class="publication-content">
-            <div class="pub-header">
-              <h3>Direct Speech to Speech Translation: A Review</h3>
-              <div class="pub-authors">M. Sarim</div>
-            </div>
-            <p class="pub-abstract">A comprehensive analysis of current approaches and challenges in direct speech-to-speech translation systems.</p>
-            <div class="publication-meta">
-              <div class="pub-venue">arXiv — 2025</div>
-              <div class="pub-actions">
-                <a href="https://arxiv.org/abs/2503.04799" class="btn-text pub-read" target="_blank" data-title="Direct Speech to Speech Translation: A Review" data-authors="M. Sarim" data-venue="arXiv — 2025" data-abstract="A comprehensive analysis of current approaches and challenges in direct speech-to-speech translation systems." data-link="https://arxiv.org/abs/2503.04799">Read Paper <span class="material-icons">arrow_forward</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="publication-card" data-aos="fade-up" data-aos-delay="160">
-          <div class="publication-content">
-            <div class="pub-header">
-              <h3>Machine Learning Based Predictive Modeling of Student Counseling Gratification</h3>
-              <div class="pub-authors">M. Sarim, et. al</div>
-            </div>
-            <p class="pub-abstract">A case study at Aligarh Muslim University exploring how machine learning can predict and improve student counseling outcomes.</p>
-            <div class="publication-meta">
-              <div class="pub-venue">Springer — 2023</div>
-              <div class="pub-actions">
-                <a href="https://link.springer.com/article/10.1007/s41870-023-01620-0" class="btn-text pub-read" target="_blank" data-title="Machine Learning Based Predictive Modeling of Student Counseling Gratification" data-authors="M. Sarim, A. Coauthor" data-venue="Springer — 2023" data-abstract="A case study at Aligarh Muslim University exploring how machine learning can predict and improve student counseling outcomes." data-link="https://link.springer.com/article/10.1007/s41870-023-01620-0">Read Paper <span class="material-icons">arrow_forward</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section class="projects-section" id="projects">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
-  
-      <div class="project-card" data-aos="fade-up">
-        <div class="project-image">
-          <div class="image-slider">
-            <img src="media/llm/ss1.png" alt="LLM Project Manager Screenshot">
-          </div>
-          <div class="slider-controls">
-            <span class="slider-prev"><span class="material-icons">arrow_back</span></span>
-            <span class="slider-next"><span class="material-icons">arrow_forward</span></span>
-          </div>
-        </div>
-        <div class="project-content">
-          <h3>LLM Based Project Manager</h3>
-          <p>An intelligent project management system that integrates AI to generate project summaries, assist in task management, and provide intelligent recommendations for efficient workflow execution.</p>
-          <ul class="project-features">
-            <li>Project-specific chat memory with retained conversation history</li>
-            <li>Role-based access control (admin, project manager, worker)</li>
-            <li>Secure authentication and controlled access to project data</li>
+          <figcaption><b>Fig. 2.</b> <span class="subs" role="group" aria-label="Screenshot"><button type="button" aria-pressed="true">(a)</button><button type="button" aria-pressed="false">(b)</button></span> Marrow: a source's brief, and the concept map.</figcaption>
+        </figure>
+        <div class="sys-body">
+          <h3>Marrow</h3>
+          <p>A research desk for one. Papers, articles and YouTube talks go in; instead of a summary you get a brief (problem, idea, method, results), checkpoint questions graded against the source, a "teach it back" step that finds gaps, and spaced-repetition cards.</p>
+          <ul>
+            <li>Takes PDFs, arXiv IDs, DOIs, web pages and videos (local Whisper transcripts)</li>
+            <li>Searches 250M scholarly works through OpenAlex</li>
+            <li>Per-project matrix, concept map and notebook</li>
           </ul>
-          <div class="tech-stack">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>HTML/CSS</span>
-            <span>Gemini/Ollama</span>
-            <span>SQLite</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/exc33ded/Advanced-Project-Manager-for-AMU" class="btn-text" target="_blank">
-              <span class="material-icons">code</span> View Code
-            </a>
-            <!-- <a href="#" class="btn-text" target="_blank">
-              <span class="material-icons">open_in_new</span> Live Demo
-            </a> -->
-          </div>
+          <p class="stack">JavaScript · LLMs · Whisper · OpenAlex</p>
+          <p class="acts"><a href="https://github.com/exc33ded/Marrow" target="_blank" rel="noopener">Code<svg class="i"><use href="#i-out"/></svg></a></p>
         </div>
-      </div>
-  
-      <div class="project-card" data-aos="fade-up">
-        <div class="project-image">
-          <div class="image-slider">
-            <img src="media/dr-recorder/ss1.png" alt="Dr Recorder Screenshot">
-            <img src="media/dr-recorder/ss2.png" alt="Dr Recorder Screenshot">
-          </div>
-          <div class="slider-controls">
-            <span class="slider-prev"><span class="material-icons">arrow_back</span></span>
-            <span class="slider-next"><span class="material-icons">arrow_forward</span></span>
-          </div>
+      </article>
+
+      <article class="sys" id="w-story">
+        <figure class="shots">
+          <div class="frame"><img src="media/storyboard/ui.webp" width="1280" height="853" alt="Storyboard AI compose screen: topic, research mode, narration language and length" loading="lazy" decoding="async"></div>
+          <figcaption><b>Fig. 3.</b> Storyboard AI, the compose screen.</figcaption>
+        </figure>
+        <div class="sys-body">
+          <h3>Storyboard AI</h3>
+          <p>One prompt in, a narrated whiteboard film out. A director agent researches the topic, writes the script and plans scenes; FLUX draws line art that is animated stroke by stroke, Kokoro narrates and faster-whisper writes the subtitles.</p>
+          <ul>
+            <li>Bring-your-own-model: any OpenAI-compatible LLM, local or hosted</li>
+            <li>A few images per scene instead of costly video generation</li>
+            <li>Fully local voice and subtitles</li>
+          </ul>
+          <p class="stack">Python · FLUX · Kokoro TTS · faster-whisper · agents</p>
+          <p class="acts"><a href="https://github.com/exc33ded/storyboard-ai" target="_blank" rel="noopener">Code<svg class="i"><use href="#i-out"/></svg></a></p>
         </div>
-        <div class="project-content">
+      </article>
+
+      <article class="sys" id="w-llmpm">
+        <figure class="shots">
+          <div class="frame"><img src="media/llm/ss1.webp" width="1400" height="798" alt="SmartTasker home screen: Intelligent Project Manager for AMU" loading="lazy" decoding="async"></div>
+          <figcaption><b>Fig. 4.</b> SmartTasker, the landing screen.</figcaption>
+        </figure>
+        <div class="sys-body">
+          <h3>LLM-based Project Manager</h3>
+          <p>A project-management system with an LLM inside: it writes project summaries, helps manage tasks and recommends next steps. It's the practical side of the task-flow problem my <i>Scientific Reports</i> paper measures.</p>
+          <ul>
+            <li>Per-project chat memory that keeps conversation history</li>
+            <li>Role-based access for admin, project manager and worker</li>
+            <li>Authenticated, controlled access to project data</li>
+          </ul>
+          <p class="stack">Python · Flask · Gemini / Ollama · SQLite</p>
+          <p class="acts"><a href="https://github.com/exc33ded/LLM-Based-Project-Manager" target="_blank" rel="noopener">Code<svg class="i"><use href="#i-out"/></svg></a></p>
+        </div>
+      </article>
+
+      <article class="sys" id="w-recorder">
+        <figure class="shots" data-shots>
+          <div class="frame">
+            <img src="media/dr-recorder/rec-ui.webp" width="1300" height="490" alt="Dr Recorder: side-by-side English and Hindi recording panels with start, stop and reset controls" loading="lazy" decoding="async">
+            <img src="media/dr-recorder/rec-about.webp" width="1250" height="720" alt="Dr Recorder: the page explaining why the app collects speech for speech-to-speech translation" loading="lazy" decoding="async" hidden>
+          </div>
+          <figcaption><b>Fig. 5.</b> <span class="subs" role="group" aria-label="Screenshot"><button type="button" aria-pressed="true">(a)</button><button type="button" aria-pressed="false">(b)</button></span> Dr Recorder.</figcaption>
+        </figure>
+        <div class="sys-body">
           <h3>Dr Recorder</h3>
-          <p>A web application that enables users to record, upload, and process English and Hindi audio recordings for translation studies.</p>
-          <ul class="project-features">
-            <li>Secure storage in Google Drive with user authentication</li>
-            <li>Hashed passwords and login system for user security</li>
-            <li>Efficient audio processing with Flask, Pydub, and Flask-Caching</li>
+          <p>A web app for recording, uploading and processing English and Hindi audio for translation studies, in the same speech-translation territory as paper [3].</p>
+          <ul>
+            <li>Recordings stored in Google Drive behind user authentication</li>
+            <li>Hashed passwords and a login system</li>
+            <li>Audio processing with Flask, Pydub and Flask-Caching</li>
           </ul>
-          <div class="tech-stack">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>JavaScript</span>
-            <span>Bootstrap</span>
-            <span>SQLite</span>
-            <span>Google Drive API</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/exc33ded/Dr-Recorder" class="btn-text" target="_blank">
-              <span class="material-icons">code</span> View Code
-            </a>
-            <a href=https://dr-recorder.onrender.com/" class="btn-text" target="_blank">
-              <span class="material-icons">open_in_new</span> Live Demo
-            </a>
-          </div>
+          <p class="stack">Python · Flask · JavaScript · SQLite · Google Drive API</p>
+          <p class="acts"><a href="https://github.com/exc33ded/Dr-Recorder" target="_blank" rel="noopener">Code<svg class="i"><use href="#i-out"/></svg></a><a href="https://dr-recorder.onrender.com/" target="_blank" rel="noopener">Live demo<svg class="i"><use href="#i-out"/></svg></a></p>
         </div>
-      </div>
-  
-      <div class="project-card" data-aos="fade-up">
-        <div class="project-image">
-          <div class="image-slider">
-            <img src="media/hds/ss1.png" alt="Health Discernment System Screenshot">
-            <img src="media/hds/ss2.png" alt="Health Discernment System Screenshot">
-            <img src="media/hds/ss3.png" alt="Health Discernment System Screenshot">
-            <img src="media/hds/ss4.png" alt="Health Discernment System Screenshot">
+      </article>
+
+      <article class="sys" id="w-hds">
+        <figure class="shots" data-shots>
+          <div class="frame">
+            <img src="media/hds/ss1.webp" width="619" height="314" alt="Health Discernment System symptom input" loading="lazy" decoding="async">
+            <img src="media/hds/ss2.webp" width="618" height="284" alt="Health Discernment System screen two" loading="lazy" decoding="async" hidden>
+            <img src="media/hds/ss3.webp" width="612" height="587" alt="Health Discernment System screen three" loading="lazy" decoding="async" hidden>
+            <img src="media/hds/ss4.webp" width="611" height="620" alt="Health Discernment System prediction result" loading="lazy" decoding="async" hidden>
           </div>
-          <div class="slider-controls">
-            <span class="slider-prev"><span class="material-icons">arrow_back</span></span>
-            <span class="slider-next"><span class="material-icons">arrow_forward</span></span>
-          </div>
-        </div>
-        <div class="project-content">
+          <figcaption><b>Fig. 6.</b> <span class="subs" role="group" aria-label="Screenshot"><button type="button" aria-pressed="true">(a)</button><button type="button" aria-pressed="false">(b)</button><button type="button" aria-pressed="false">(c)</button><button type="button" aria-pressed="false">(d)</button></span> Health Discernment System.</figcaption>
+        </figure>
+        <div class="sys-body">
           <h3>Health Discernment System</h3>
-          <p>An AI-powered system that uses machine learning to analyze symptoms and medical history, providing personalized illness predictions.</p>
-          <ul class="project-features">
-            <li>Intuitive interface for proactive health engagement</li>
-            <li>Regular updates aligned with latest medical advancements</li>
-            <li>Accurate health assessments through ML algorithms</li>
+          <p>My senior project: machine learning over symptoms and medical history that returns a personalised illness prediction.</p>
+          <ul>
+            <li>A plain interface for checking symptoms early</li>
+            <li>Predictions from TensorFlow and scikit-learn models</li>
           </ul>
-          <div class="tech-stack">
-            <span>Python</span>
-            <span>TensorFlow</span>
-            <span>Scikit-Learn</span>
-            <span>Flask</span>
-            <span>Tailwind</span>
-            <span>SQLite</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/exc33ded/HealthDS" class="btn-text" target="_blank">
-              <span class="material-icons">code</span> View Code
-            </a>
-            <!-- <a href="#" class="btn-text">
-              <span class="material-icons">videocam</span> Watch Demo
-            </a> -->
-          </div>
+          <p class="stack">Python · TensorFlow · scikit-learn · Flask · Tailwind</p>
+          <p class="acts"><a href="https://github.com/exc33ded/HealthDS" target="_blank" rel="noopener">Code<svg class="i"><use href="#i-out"/></svg></a></p>
         </div>
-      </div>
-  
-      <div class="project-card" data-aos="fade-up">
-        <div class="project-image">
-          <div class="image-slider">
-            <img src="media/pms/ss1.webp" alt="Project Management System Screenshot">
-          </div>
-          <div class="slider-controls">
-            <span class="slider-prev"><span class="material-icons">arrow_back</span></span>
-            <span class="slider-next"><span class="material-icons">arrow_forward</span></span>
-          </div>
-        </div>
-        <div class="project-content">
-          <h3>Project Management System</h3>
-          <p>A comprehensive system for managing projects with optimized task assignments and resource distribution to enhance productivity.</p>
-          <ul class="project-features">
-            <li>ML-driven analysis for resource optimization</li>
-            <li>Efficient task assignment and tracking</li>
-            <li>User-friendly interface for project management</li>
-          </ul>
-          <div class="tech-stack">
-            <span>PHP</span>
-            <span>MySQL</span>
-            <span>JavaScript</span>
-            <span>Bootstrap</span>
-            <span>HTML/CSS</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/exc33ded/PMS" class="btn-text" target="_blank">
-              <span class="material-icons">code</span> View Code
-            </a>
-            <!-- <a href="#" class="btn-text" target="_blank">
-              <span class="material-icons">open_in_new</span> Live Demo
-            </a> -->
-          </div>
-        </div>
-      </div>
-  
-      <div class="cta-container" data-aos="fade-up">
-        <a href="https://github.com/exc33ded" class="btn-primary" target="_blank">View More Projects</a>
-      </div>
-    </div>
-  </section>
+      </article>
 
-  <!-- Contact Section -->
-  <section class="contact-section" id="contact">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
-      <div class="contact-container">
-        <div class="contact-info" data-aos="fade-right">
-          <h3>Let's build something amazing together</h3>
-          <p>I'm currently looking for new opportunities to apply my AI and machine learning skills. Feel free to reach
-            out if you have a project in mind or just want to connect!</p>
-          <div class="contact-methods">
-            <div class="contact-method">
-              <span class="material-icons">email</span>
-              <div>
-                <h4>Email</h4>
-                <a href="mailto:msarim9662@gmail.com">msarim9662@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-method">
-              <span class="material-icons">phone</span>
-              <div>
-                <h4>Phone</h4>
-                <a href="tel:+917417800414">+91 7417800414</a>
-              </div>
-            </div>
-            <div class="contact-method">
-              <span class="material-icons">location_on</span>
-              <div>
-                <h4>Location</h4>
-                <p>Aligarh, Uttar Pradesh, India</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="contact-form" data-aos="fade-left">
-          <form id="contactForm">
-            <div class="form-group">
-               <label for="name">Name</label>
-               <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-               <label for="email">Email</label>
-               <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-               <label for="subject">Subject</label>
-               <input type="text" id="subject" name="subject" required>
-            </div>
-            <div class="form-group">
-               <label for="message">Message</label>
-               <textarea id="message" name="message" rows="5" required></textarea>
-            </div>
-            <button type="submit" class="btn-primary">Send Message</button>
-         </form>
-        </div>
-      </div>
-    </div>
-  </section>
+      <h3 class="index-h">Everything else</h3>
+      <ul class="index">
+        <li id="w-excali"><a href="https://github.com/exc33ded/excalidraw-ai" target="_blank" rel="noopener"><b>excalidraw-ai</b><span>An AI agent inside Excalidraw: reads and edits the live canvas, draws diagrams from text, cleans up hand-drawn sketches.</span><code>JavaScript · React · agents</code></a></li>
+        <li id="w-galaxy"><a href="https://github.com/exc33ded/Galaxy-Collision-Simulation-with-GNN-and-Physics" target="_blank" rel="noopener"><b>Galaxy collision, GNN + physics</b><span>Two galaxies colliding: an N-body gravity simulation with a graph neural network for learned motion, in interactive 3D.</span><code>Python · GNN · Streamlit · Plotly</code></a></li>
+        <li id="w-livedocs"><a href="https://github.com/exc33ded/living-docs" target="_blank" rel="noopener"><b>living-docs</b><span>A Claude Code plugin that keeps a project's docs and README in sync with the code after every commit.</span><code>Claude Code plugin</code></a></li>
+        <li id="w-deeptest"><a href="https://github.com/exc33ded/deep-tester" target="_blank" rel="noopener"><b>deep-tester</b><span>A Claude Code skill that tests a running app like a QA lead: recon, a gated test plan, load, accessibility, a report.</span><code>Claude Code skill</code></a></li>
+        <li id="w-testgen"><a href="https://github.com/exc33ded/test-case-generator" target="_blank" rel="noopener"><b>test-case-generator</b><span>A Claude Code skill that finds where code breaks first, then writes tests against approved expectations, not current behaviour.</span><code>Claude Code skill</code></a></li>
+        <li id="w-digest"><a href="https://github.com/exc33ded/prefect-AI-news-run" target="_blank" rel="noopener"><b>daily-ai-digest</b><span>A serverless Prefect flow that finds fresh AI news, summarises it with DeepSeek and emails a newspaper-style digest.</span><code>Python · Prefect · Tavily · DeepSeek</code></a></li>
+        <li><a href="https://github.com/exc33ded/Mini-Insurance-Document-Validator" target="_blank" rel="noopener"><b>Insurance document validator</b><span>A FastAPI service that extracts policy details with Gemini into structured JSON and checks them against business rules.</span><code>Python · FastAPI · Pydantic · Gemini · Docker</code></a></li>
+        <li><a href="https://github.com/exc33ded/LeetMentor" target="_blank" rel="noopener"><b>LeetMentor</b><span>A browser extension that coaches LeetCode problems Socratically, from brute force to optimal, without giving the answer.</span><code>JavaScript · Gemini</code></a></li>
+        <li><a href="https://github.com/exc33ded/Library-App" target="_blank" rel="noopener"><b>Words and Wounds</b><span>An offline personal book library for Android: track reading, progress and a yearly goal. No account, no cloud.</span><code>Kotlin · Jetpack Compose</code></a></li>
+        <li><a href="https://github.com/exc33ded/Audio-5D" target="_blank" rel="noopener"><b>5D audio stories</b><span>Turns a text story into spatial audio with TTS, dynamic panning and reverb. Headphones on.</span><code>Python · TTS · audio</code></a></li>
+        <li><a href="https://github.com/exc33ded/ocr-doctor-prescription-reader" target="_blank" rel="noopener"><b>Prescription reader</b><span>Upload a prescription image; OCR pulls out patient, doctor and medication details as structured JSON.</span><code>Python · Flask · OCR</code></a></li>
+        <li><a href="https://github.com/exc33ded/PMS" target="_blank" rel="noopener"><b>Project Management System</b><span>ML-assisted task assignment and resource distribution. A fifth-semester mini project.</span><code>PHP · MySQL · JavaScript</code></a></li>
+      </ul>
+      <p class="more"><a href="https://github.com/exc33ded" target="_blank" rel="noopener">All repositories on GitHub<svg class="i"><use href="#i-out"/></svg></a></p>
+    </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <a href="#">MS</a>
-          <p>Building the future with AI</p>
-        </div>
-        <div class="footer-links">
-          <div class="footer-nav">
-            <h4>Navigation</h4>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#volunteer">Volunteer</a>
-            <a href="#publications">Publications</a>
-            <a href="#projects">Projects</a>
-            <a href="https://sarimblog.vercel.app/" target="_blank">Blog</a>
-            <a href="#contact">Contact</a>
-          </div>
-          <div class="footer-social">
-            <h4>Connect</h4>
-            <a href="https://www.linkedin.com/in/mohammed-sarim-ml/" target="_blank">LinkedIn</a>
-            <a href="https://github.com/exc33ded" target="_blank">GitHub</a>
-            <a href="mailto:msarim9662@gmail.com">Email</a>
-          </div>
-        </div>
+    <section class="path wrap" id="path" aria-labelledby="path-h">
+      <div class="sec-head">
+        <h2 id="path-h">Path</h2>
+        <p>How I got here, most recent first.</p>
       </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 Mohammed Sarim. All rights reserved.</p>
-        <p>Designed and developed with ❤️</p>
+      <ol class="steps">
+        <li class="is-now">
+          <p class="yr">2025 – now</p>
+          <div>
+            <h3>Data Scientist <span>QuantFlow AG</span></h3>
+            <p>Data science in industry, since October 2025.</p>
+          </div>
+        </li>
+        <li>
+          <p class="yr">2024 – 25</p>
+          <div>
+            <h3>AI Mentor <span>Computer Science Society, AMU</span></h3>
+            <p>Showed junior students how AI is used in healthcare, finance and technology, mentored them through their first projects, and organised an AI hackathon built around real-world problems.</p>
+          </div>
+        </li>
+        <li>
+          <p class="yr">2023 – 24</p>
+          <div>
+            <h3>Machine Learning Lead <span>Google Developer Student Club, AMU</span></h3>
+            <p>Ran the club's machine-learning division: events that built ML skills across the student community, and a hackathon where students presented ML solutions.</p>
+          </div>
+        </li>
+        <li>
+          <p class="yr">2023</p>
+          <div>
+            <h3>Competitive Programming Intern <span>Computer Science Society, AMU</span></h3>
+            <p>Solved 400+ competitive-programming problems and helped run weekly contests.</p>
+          </div>
+        </li>
+        <li>
+          <p class="yr">2023</p>
+          <div>
+            <h3>Report Writer <span>Int. Conf. on Emerging Computational Intelligence</span></h3>
+            <p>Wrote up conference sessions and helped publish the summaries in a newspaper for a general audience.</p>
+          </div>
+        </li>
+        <li>
+          <p class="yr">2022</p>
+          <div>
+            <h3>Data Science Intern <span>SmartKnower</span></h3>
+            <p>Predictive models for marketing optimisation, the analysis behind them, and presenting the results to stakeholders.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-h">
+      <div class="contact-intro">
+        <h2 id="contact-h">Write to me</h2>
+        <p>About a research position, a role, or a collaboration. I read everything.</p>
+        <p class="email"><a href="mailto:msarim9662@gmail.com">msarim9662@gmail.com</a></p>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/mohammed-sarim-ml/" target="_blank" rel="noopener">LinkedIn<svg class="i"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://github.com/exc33ded" target="_blank" rel="noopener">GitHub<svg class="i"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://sarimblog.vercel.app/" target="_blank" rel="noopener">Blog<svg class="i"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://drive.google.com/file/d/1Rd-3-D1__ZuHwgH508k9VoCGZrj4o_93/view?usp=sharing" target="_blank" rel="noopener">CV<svg class="i"><use href="#i-out"/></svg></a></li>
+        </ul>
+        <p class="where">Aligarh, Uttar Pradesh, India</p>
       </div>
-    </div>
+      <form id="contactForm" class="form" novalidate>
+        <div class="field"><label for="name-in">Name</label><input id="name-in" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" required></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea></div>
+        <div class="send">
+          <button type="submit">Send message</button>
+          <p class="status" id="formStatus" role="status"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>© 2026 Mohammed Sarim</p>
+    <p>Fig. 1 is drawn live in your browser; its wiring comes from the projects on this page.</p>
+    <a href="#top">Back to top</a>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="js/app.js"></script>
-  <script src="js/globe.js"></script>
-  <script src="js/email.js"></script>
-
-  <!-- Publication Detail Modal -->
-  <div id="pubModal" class="pub-modal" aria-hidden="true">
-    <div class="pub-modal-content">
-      <button class="pub-modal-close" aria-label="Close">&times;</button>
-      <div class="pub-modal-body">
-        <h3 id="modalTitle">Title</h3>
-        <div class="modal-authors" id="modalAuthors">Authors</div>
-        <div class="modal-venue" id="modalVenue">Venue</div>
-        <p class="modal-abstract" id="modalAbstract">Abstract</p>
-        <div class="modal-links" id="modalLinks"></div>
-      </div>
-    </div>
-  </div>
+  <script src="js/brain.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js" defer></script>
+  <script src="js/email.js" defer></script>
 </body>
-
 </html>

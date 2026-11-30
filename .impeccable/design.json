@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: Mohammed Sarim",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Figure Paper", "canonical": "#fbfbf9", "tonalRamp": ["#1d1c18", "#3a3934", "#5a5852", "#7c7a73", "#a09e97", "#c5c3bc", "#e6e4de", "#fbfbf9"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#14131a", "tonalRamp": ["#14131a", "#2a2931", "#4f4d58", "#67656f", "#908e98", "#b3b1ba", "#dcdad3", "#f2f1ec"] },
+      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "#dcdad3", "tonalRamp": ["#2a2931", "#4a4842", "#6c6a63", "#8f8d86", "#b2b0a9", "#dcdad3", "#ebe9e3", "#f2f1ec"] },
+      "viridis-research": { "role": "primary", "displayName": "Research Violet", "canonical": "#440154", "tonalRamp": ["#2a0034", "#440154", "#5e1a70", "#7a3a8e", "#9a62ad", "#b49bea", "#d2c3f2", "#ece5fa"] },
+      "viridis-mid": { "role": "primary", "displayName": "Signal Teal-Blue", "canonical": "#31688e", "tonalRamp": ["#173449", "#224e6c", "#31688e", "#4486ab", "#5fb0d0", "#8cc6dd", "#bcdeeb", "#e6f2f7"] },
+      "viridis-system": { "role": "secondary", "displayName": "Systems Green", "canonical": "#35b779", "tonalRamp": ["#440154", "#482878", "#3e4989", "#31688e", "#26828e", "#1f9e89", "#35b779", "#6ece58"] },
+      "viridis-lime": { "role": "secondary", "displayName": "Viridis Lime", "canonical": "#b5de2b", "tonalRamp": ["#2f3a0b", "#4c5e12", "#6c851a", "#8fae22", "#b5de2b", "#c9e86a", "#ddf1a3", "#f1f9d8"] },
+      "error": { "role": "neutral", "displayName": "Error Red", "canonical": "#9b1c2c", "tonalRamp": ["#3d0b11", "#5e111b", "#7d1724", "#9b1c2c", "#c24a58", "#ff8f8f", "#ffc1c1", "#ffe8e8"] },
+      "paper-dark": { "role": "neutral", "displayName": "Night Paper", "canonical": "#0f0e13" },
+      "research-dark": { "role": "primary", "displayName": "Lavender Research", "canonical": "#b49bea" },
+      "mid-dark": { "role": "primary", "displayName": "Sky Teal", "canonical": "#5fb0d0" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name as figure title. One per page." },
+      "headline": { "displayName": "Headline", "purpose": "Section heads, on a 1px ink rule." },
+      "title": { "displayName": "Title", "purpose": "Featured system names, Path roles, Toolbox terms." },
+      "paper-title": { "displayName": "Paper Title", "purpose": "Titles of published papers only (journal voice)." },
+      "body": { "displayName": "Body", "purpose": "Prose in Ink Secondary at a 60-65ch measure." },
+      "label": { "displayName": "Label (mono)", "purpose": "Data only: ticks, years, venues, stacks, counts." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Plot point scale and fade on selection." },
+      { "name": "state", "value": "0.18s", "purpose": "Colour, border and background transitions on links, rows, buttons and inputs." },
+      { "name": "reduced-motion", "value": "transition-duration: .01ms", "purpose": "All transitions collapse; the plot shows its final layout with no settle." }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "640px" },
+      { "name": "stack", "value": "900px" },
+      { "name": "plot-narrow", "value": "560px (plot width)" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled typographic button; the form submit.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Send message</button>",
+      "css": ".ds-btn-primary { font: 600 1rem var(--sans); color: var(--paper); background: var(--ink); border: 0; padding: .95rem 1.6rem; border-radius: 2px; cursor: pointer; transition: background .18s; } .ds-btn-primary:hover { background: var(--research); } .ds-btn-primary:focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }"
+    },
+    {
+      "name": "CV Outline Link",
+      "kind": "button",
+      "refersTo": "nav-cv",
+      "description": "Outlined nav action that inverts on hover.",
+      "html": "<a class=\"ds-cv\" href=\"#\">CV</a>",
+      "css": ".ds-cv { font: 400 .94rem var(--sans); color: var(--ink); text-decoration: none; border: 1px solid var(--ink); padding: .3rem .7rem; border-radius: 2px; transition: background .18s, color .18s; } .ds-cv:hover { background: var(--ink); color: var(--paper); } .ds-cv:focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }"
+    },
+    {
+      "name": "Underline Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Label above, single underline, teal on focus.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-n\">Name</label><input id=\"ds-n\"></div>",
+      "css": ".ds-field label { display: block; font: 500 .9rem var(--sans); color: var(--ink); margin-bottom: .2rem; } .ds-field input { width: 100%; font: 400 1.0625rem var(--sans); color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink3); border-radius: 0; padding: .55rem 0; transition: border-color .18s, box-shadow .18s; } .ds-field input:focus { outline: none; border-color: var(--mid); box-shadow: 0 1px 0 var(--mid); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "description": "Sticky header: mark left, quiet links, CV outline and round theme toggle right.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-mark\" href=\"#\">M. Sarim</a><nav><a href=\"#\">Papers</a><a href=\"#\">Work</a><a href=\"#\">Path</a><button class=\"ds-theme\" aria-label=\"Switch theme\"><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\"><path d=\"M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg></button></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 1.5rem; background: color-mix(in srgb, var(--paper) 94%, transparent); border-bottom: 1px solid var(--rule); font-family: var(--sans); } .ds-mark { font-weight: 650; letter-spacing: -0.02em; font-size: 1.05rem; color: var(--ink); text-decoration: none; } .ds-top nav { display: flex; align-items: center; gap: 1.5rem; font-size: .94rem; } .ds-top nav a { color: var(--ink2); text-decoration: none; transition: color .18s; } .ds-top nav a:hover { color: var(--ink); } .ds-theme { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--ink); cursor: pointer; transition: border-color .18s; } .ds-theme:hover { border-color: var(--ink); } .ds-theme:focus-visible, .ds-top nav a:focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }"
+    },
+    {
+      "name": "Subfigure Toggles",
+      "kind": "chip",
+      "refersTo": "subfigure-toggle",
+      "description": "Mono (a)(b)(c) labels inside a caption that pick the screenshot.",
+      "html": "<span class=\"ds-subs\"><button aria-pressed=\"true\">(a)</button><button aria-pressed=\"false\">(b)</button></span>",
+      "css": ".ds-subs { display: inline-flex; gap: .15rem; } .ds-subs button { font: 500 .8rem/1 var(--mono); color: var(--ink2); background: none; border: 1px solid transparent; padding: .35rem .3rem; border-radius: 2px; cursor: pointer; min-width: 2rem; min-height: 1.9rem; } .ds-subs button:hover { border-color: var(--rule); color: var(--ink); } .ds-subs button[aria-pressed=\"true\"] { background: var(--ink); color: var(--paper); } .ds-subs button:focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }"
+    },
+    {
+      "name": "Figure Frame",
+      "kind": "card",
+      "description": "Screenshot plate with a numbered caption.",
+      "html": "<figure class=\"ds-fig\"><div class=\"ds-frame\"></div><figcaption><b>Fig. 2.</b> Marrow, a source's brief.</figcaption></figure>",
+      "css": ".ds-fig { margin: 0; } .ds-frame { background: var(--white); border: 1px solid var(--rule); aspect-ratio: 16 / 10; } .ds-fig figcaption { font: 400 .9rem/1.5 var(--sans); color: var(--ink2); margin-top: .7rem; } .ds-fig figcaption b { color: var(--ink); font-weight: 600; }"
+    },
+    {
+      "name": "Reference Entry",
+      "kind": "custom",
+      "description": "Numbered paper with serif title and mono venue line.",
+      "html": "<div class=\"ds-ref\"><span class=\"ds-ref-n\">[1]</span><div><h3>Generating Reliable Software Project Task Flows with Large Language Models</h3><p class=\"ds-meta\">M. Sarim, et al. · <span>Scientific Reports, 2025</span></p></div></div>",
+      "css": ".ds-ref { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); padding-block: 2rem; border-bottom: 1px solid var(--rule); } .ds-ref-n { font: 500 .9rem/2.1 var(--mono); color: var(--research); } .ds-ref h3 { margin: 0; font: 500 1.5rem/1.25 var(--serif); letter-spacing: -0.005em; color: var(--ink); max-width: 40ch; } .ds-meta { font: 400 .82rem var(--mono); color: var(--ink3); margin: .6rem 0 0; } .ds-meta span { color: var(--research); }"
+    },
+    {
+      "name": "Index Row",
+      "kind": "custom",
+      "refersTo": "index-row-hover",
+      "description": "Whole-row link in the Everything else list.",
+      "html": "<a class=\"ds-row\" href=\"#\"><b>LeetMentor</b><span>A browser extension that coaches LeetCode problems Socratically.</span><code>JavaScript · Gemini</code></a>",
+      "css": ".ds-row { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr) minmax(0, 10rem); gap: .3rem 2rem; align-items: baseline; padding: 1rem .4rem; text-decoration: none; color: var(--ink2); font: 400 1rem/1.6 var(--sans); border-bottom: 1px solid var(--rule); transition: background .18s, color .18s; } .ds-row b { color: var(--ink); font-weight: 600; } .ds-row code { font: 400 .78rem/1.5 var(--mono); color: var(--ink3); text-align: right; } .ds-row:hover { background: var(--hover); color: var(--ink); } .ds-row:hover b { color: var(--research); } .ds-row:focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }"
+    },
+    {
+      "name": "Status Dot",
+      "kind": "custom",
+      "description": "Systems Green dot meaning live or current.",
+      "html": "<p class=\"ds-now\"><span class=\"ds-dot\"></span>2025 – now</p>",
+      "css": ".ds-now { font: 400 .95rem var(--mono); color: var(--ink); } .ds-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--system); border: 1px solid var(--edge); margin-right: .5rem; vertical-align: .05em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Fig. 1",
+    "overview": "The whole site is a figure in a paper. White figure ground, ink text, hairline axes and rules that double as the page grid, and exactly one colour scale: viridis, which encodes where a thing sits between research and shipped systems. Nothing on the page is decorated; everything is labelled. Screenshots are numbered figures, papers are a numbered reference list, years and stacks are set in mono like tick labels.\n\nDensity is that of a well-set journal page: generous section spacing, narrow reading measures, long horizontal hairlines separating rows instead of boxes containing them. Hierarchy comes from scale and weight of one grotesk, with a serif reserved for paper titles so they read in a journal's voice. Dark mode is the same figure printed for a screen at night: paper and ink swap, viridis stays.",
+    "keyCharacteristics": [
+      "One plotted hero: a scatter of works on two labelled topic axes, with a caption bar that is the primary action surface.",
+      "Viridis is the only colour, and it carries meaning (violet = research, green = systems).",
+      "Hairline rules (1px) divide; nothing is carded or shadowed.",
+      "Every image is a numbered figure with a \"Fig. n.\" bold-labelled caption.",
+      "Mono is for data only: ticks, years, venues, stacks, counts."
+    ],
+    "rules": [
+      { "name": "The Colour Is Data Rule", "body": "Viridis is the only hue on the page and each stop means a position on the research-to-systems axis. Violet marks research objects, green marks live or shipped things. Never use a viridis stop as decoration, and never introduce a second hue family.", "section": "colors" },
+      { "name": "The Same Figure At Night Rule", "body": "Dark mode swaps the neutral tokens and lifts violet and teal for contrast; the scale's meaning does not change. Every surface is themed through the custom properties, never with per-component dark overrides.", "section": "colors" },
+      { "name": "The Journal Voice Rule", "body": "The serif is reserved for the titles of published papers. Systems, roles and sections never use it.", "section": "typography" },
+      { "name": "The Mono Is A Measurement Rule", "body": "Mono sets data (dates, venues, stacks, coordinates, counts), never sentences, headings or labels-above-headings.", "section": "typography" },
+      { "name": "The Hairline Not Box Rule", "body": "Structure is drawn with 1px horizontal rules: ink under section heads and above the caption and index, Rule grey between rows. Never wrap content in shadowed or filled cards.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do label every image as a numbered figure with a bold \"Fig. n.\" caption, and keep figure numbering sequential down the page.",
+      "Do let colour mean position on the research-to-systems scale: violet for papers and research actions, green dots for live or current things.",
+      "Do divide content with 1px rules (ink under section heads, Rule grey between rows) and lay rows on the 4:8 or 7:5 two-column grid.",
+      "Do set dates, venues, stacks and counts in Fragment Mono with tabular numerals.",
+      "Do theme only through the custom properties, so dark mode stays a swap of paper and ink.",
+      "Do keep prose to a 60 to 65ch measure in Ink Secondary."
+    ],
+    "donts": [
+      "Don't introduce a second hue family, gradients, or viridis stops used as decoration.",
+      "Don't use shadows or filled cards; depth is plate, rule and dimming only.",
+      "Don't set a paper title in the grotesk, or anything other than a paper title in the serif.",
+      "Don't set sentences or headings in mono, or put small mono labels above headings.",
+      "Don't round corners beyond 2px on controls; circles are reserved for data marks and the theme toggle."
+    ]
+  }
+}

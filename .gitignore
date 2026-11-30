@@ -1,0 +1,8 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# local review evidence (screenshots, decision pages) — not part of the site
+/.jury/
+/.impeccable/review/
+/.impeccable/questions/
+/.impeccable/mocks/
